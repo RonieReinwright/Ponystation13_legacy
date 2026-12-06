@@ -150,7 +150,7 @@ h1.alert, h2.alert		{color: #000000;}
 .his_grace				{color: #15D512;	font-family: "Courier New", cursive, sans-serif;	font-style: italic;}
 .hypnophrase			{color: #3bb5d3;	font-weight: bold;}
 
-.phobia			{color: #dd0000;	font-weight: bold;}
+.phobia					{color: #dd0000;	font-weight: bold;}
 
 .icon					{height: 1em;	width: auto;}
 
